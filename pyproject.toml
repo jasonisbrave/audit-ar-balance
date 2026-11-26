@@ -1,0 +1,10 @@
+[project]
+name = "audit-ar-balance"
+version = "0.1.0"
+description = "往来科目余额构成：把往来科目期末余额拆成逐笔构成，输出账龄、勾稽与异常。"
+requires-python = ">=3.12"
+dependencies = ["pandas>=2.0", "openpyxl>=3.1"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+addopts = "-q"

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "ar-balance-composition",
+  "name": "往来科目余额构成",
+  "version": "0.1.0",
+  "kind": "tool",
+  "api_version": "1",
+  "protocol": "jsonrpc-stdio",
+  "entry": "python -m ar_balance_plugin",
+  "tools": [
+    "ar-balance-composition"
+  ],
+  "skills": [
+    "ar-balance-composition"
+  ],
+  "description": "把往来科目期末余额拆成逐笔构成，输出账龄、勾稽与异常。",
+  "compatibility": {
+    "shell": ">=0.1.0",
+    "engine": ">=0.1.0",
+    "sdk": ">=1.0.0"
+  },
+  "permissions": {
+    "filesystem": {
+      "read": [
+        "project:input",
+        "project:workpapers"
+      ],
+      "write": [
+        "project:output",
+        "project:evidence"
+      ]
+    },
+    "network": {
+      "domains": []
+    },
+    "external_apps": [],
+    "shell": false
+  },
+  "resources": {
+    "timeout_sec": 120,
+    "memory_mb": 2048,
+    "concurrency": 1
+  }
+}
