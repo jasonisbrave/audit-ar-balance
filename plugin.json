@@ -6,7 +6,7 @@
   "kind": "tool",
   "api_version": "1",
   "protocol": "jsonrpc-stdio",
-  "entry": "python -m ar_balance_plugin",
+  "entry": "rust\\target\\release\\ar-balance-composition.exe",
   "tools": [
     "ar-balance-composition"
   ],

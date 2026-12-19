@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","id":1,"method":"run","params":{"job":{"job_id":"demo-001","inputs":[{"kind":"ledger","path":"examples/demo_ledger.csv"}],"params":{"account":"1122","counterparty":"示例科技有限公司","period_start":"2024-01-01","period_end":"2025-12-31","as_of":"2025-12-31","opening_mode":"auto","method":"fifo","aging_buckets":[365,730,1095]},"out_dir":"examples/out"}}}

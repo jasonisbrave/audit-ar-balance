@@ -1,0 +1,26 @@
+[package]
+name = "ar-balance-composition"
+version = "0.1.0"
+edition = "2021"
+description = "往来科目余额构成：把往来科目期末余额拆成逐笔构成，输出账龄、勾稽与异常。"
+publish = false
+
+[lib]
+name = "ar_balance_composition"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ar-balance-composition"
+path = "src/main.rs"
+
+[dependencies]
+calamine = { version = "0.40", features = ["dates"] }
+chrono = "0.4"
+csv = "1.4"
+encoding_rs = "0.8"
+rust_xlsxwriter = "0.106"
+serde_json = { version = "1", features = ["preserve_order"] }
+sha2 = "0.10"
+
+[dev-dependencies]
+tempfile = "3"
